@@ -73,5 +73,3 @@ O projeto foi desenvolvido individualmente com o uso do Python, o que facilitou 
 Para executar o projeto, é necessário ter Python instalado e as bibliotecas pandas, matplotlib e scipy.
 
 Abra o notebook `analise_loja_roupas.ipynb` em um ambiente compatível com Jupyter Notebook ou VS Code e execute as células em ordem.
-## Integrante
-- HINGRID MENESES SANTOS
